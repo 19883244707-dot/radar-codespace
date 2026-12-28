@@ -1,0 +1,11 @@
+{
+  "name": "radar-demo",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "sudo bash .devcontainer/bootstrap.sh",
+  "postStartCommand": "sudo bash .devcontainer/bootstrap.sh",
+  "forwardPorts": [6580],
+  "hostRequirements": { "cpus": 2, "memory": "8gb", "storage": "32gb" }
+}
